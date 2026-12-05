@@ -20,6 +20,20 @@ function UpBoardClass10() {
         <li>सामाजिक विज्ञान (Social Science)</li>
         <li>संस्कृत (Sanskrit)</li>
       </ul>
+      
+<h2>2026–27 का आधिकारिक सिलेबस (Syllabus)</h2>
+
+<div style={{ display: 'grid', gap: 12 }}>
+  <a href="/901-Hindi-Class-10.pdf" download>हिंदी – सिलेबस PDF डाउनलोड करें</a>
+  <a href="/917-English-Class-10.pdf" download>अंग्रेजी – सिलेबस PDF डाउनलोड करें</a>
+  <a href="/923-Sanskrit-Class-10.pdf" download>संस्कृत – सिलेबस PDF डाउनलोड करें</a>
+  <a href="/928-Maths-Class-10.pdf" download>गणित – सिलेबस PDF डाउनलोड करें</a>
+  <a href="/931-Science-Class-10.pdf" download>विज्ञान – सिलेबस PDF डाउनलोड करें</a>
+  <a href="/932-Social-Science-Class-10.pdf" download>सामाजिक विज्ञान – सिलेबस PDF डाउनलोड करें</a>
+</div>
+
+<hr />
+
 
       <hr />
 
