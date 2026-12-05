@@ -58,6 +58,7 @@ function Home() {
             <a href="#classes">कक्षाएँ</a>
             <a href="#subjects">विषय</a>
             <a href="#quiz">क्विज़</a>
+            <a href="/up-board-class-10">कक्षा 10 सामग्री</a>
           </nav>
         </div>
       </header>
