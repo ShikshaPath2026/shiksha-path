@@ -52,7 +52,7 @@ function Home() {
       <header>
         <div className="nav">
           <div className="brand">
-            Vidya<span>Spark</span> ✦
+            Shiksha<span>Path</span> ✦
           </div>
           <nav aria-label="मुख्य नेविगेशन">
             <a href="#classes">कक्षाएँ</a>
@@ -73,7 +73,7 @@ function Home() {
               और आगे बढ़ो!
             </h1>
             <p>
-              हर बच्चे के लिए आसान पढ़ाई। अपनी कक्षा और बोर्ड चुनें, विषयों के साथ अभ्यास करें और रोज़ कुछ नया
+    l          हर बच्चे के लिए आसान पढ़ाई। अपनी कक्षा और बोर्ड चुनें, विषयों के साथ अभ्यास करें और रोज़ कुछ नया
               सीखें।
             </p>
             <a className="btn btn-light" href="#classes">
@@ -194,7 +194,7 @@ function Home() {
         </section>
 
         <p className="notice">
-          ध्यान दें: यह VidyaSpark का शुरुआती डेमो है। अभी इसमें नमूना क्विज़ और विषय सूची है; सभी कक्षाओं का पूरा
+          ध्यान दें: यह Shiksha Path का शुरुआती डेमो है। अभी इसमें नमूना क्विज़ और विषय सूची है; सभी कक्षाओं का पूरा
           पाठ्यक्रम, सत्यापित नोट्स, PDF और अध्यायवार टेस्ट जोड़ना अगला चरण होगा। बोर्ड/स्कूल की नवीनतम पाठ्यपुस्तक
           और सिलेबस से सामग्री मिलाकर ही प्रकाशित करें।
         </p>
@@ -202,7 +202,7 @@ function Home() {
 
       <footer>
         <div className="brand" style={{ color: 'white' }}>
-          Vidya<span>Spark</span> ✦
+          Shiksha<span>Path</span> ✦
         </div>
         <p>सीखो, समझो और आगे बढ़ो!</p>
         <p>UP Board + CBSE | कक्षा 1–10 | मुफ्त शिक्षा</p>
